@@ -12,11 +12,11 @@ Quelle für BariStore: `https://github.com/B2daJ/kraftplan/releases/latest/downl
 
 BariStore vergibt beim Signieren kein Recht für Apple Health. Der Kurzbefehl liest den Puls und gibt ihn an die App weiter. Der Name muss genau `Kraftplan Puls` lauten.
 
-1. **Gesundheitsmessungen suchen**: Typ ist Herzfrequenz, Startdatum ist in den letzten 3 Stunden. Sortieren nach Startdatum, neueste zuerst. Limit 600.
+1. **Gesundheitsmessungen suchen**: Typ ist Herzfrequenz, Startdatum ist in den letzten 1 Tagen (kürzer geht nicht, die App nimmt nur die Werte aus dem Training). Sortieren nach Startdatum, neueste zuerst. Ein Limit ist nicht nötig.
 2. **Mit jedem wiederholen** (Gesundheitsmessungen). Darin **Text**: `[Startdatum];[Wert]`. Startdatum antippen, Datumsformat ISO 8601, Zeit einschließen an.
 3. **Text kombinieren** (Wiederholungsergebnisse), Trennzeichen eigenes: `|`
 4. **URL codieren** (kombinierter Text)
-5. **URLs öffnen**: `kraftplan://puls?d=[URL-codierter Text]`
+5. **URLs öffnen**: `kraftplan://puls?d=` und direkt dahinter die Variable „URL-codierter Text“ aus der Leiste über der Tastatur einfügen. Den Namen nicht abtippen und keine Klammern setzen.
 
 Danach in der App unter Mehr > Puls „Kurzbefehl testen“ antippen, Health-Zugriff erlauben und den Schalter „eingerichtet“ einschalten.
 
