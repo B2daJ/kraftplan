@@ -77,8 +77,8 @@ struct UebungAnsicht: View {
 
     private var bewegung: some View {
         VStack(alignment: .leading, spacing: 12) {
-            FigurAnsicht(uebung: uebung).background(Farbe.karte, in: .rect(cornerRadius: 24))
-            Text("Antippen hält die Bewegung an. \(uebung.animation?.hinweis ?? "")").font(.subheadline).foregroundStyle(Farbe.leise)
+            UebungsBild(uebung: uebung).background(Farbe.karte).clipShape(.rect(cornerRadius: 24))
+            Text(uebung.video == nil ? "Antippen hält die Bewegung an. \(uebung.animation?.hinweis ?? "")" : "Antippen hält das Video an. Die arbeitenden Muskeln sind rötlich hervorgehoben.").font(.subheadline).foregroundStyle(Farbe.leise)
             Text(uebung.kurz)
             if let h = speicher.hinweis(uebung.id) { ClaudeHinweis(text: h) }
         }

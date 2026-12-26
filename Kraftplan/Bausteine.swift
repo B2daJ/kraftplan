@@ -117,9 +117,10 @@ struct UebungsZeile: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            FigurAnsicht(uebung: uebung, bewegt: false)
-                .frame(width: 76)
-                .background(Farbe.karte, in: .rect(cornerRadius: 12))
+            UebungsBild(uebung: uebung, bewegt: false)
+                .frame(width: 84, height: 70)
+                .background(Farbe.karte)
+                .clipShape(.rect(cornerRadius: 12))
             VStack(alignment: .leading, spacing: 2) {
                 (Text(nr.map { $0 + " " } ?? "").foregroundStyle(Farbe.koralle) + Text(uebung.name))
                     .font(.headline)
@@ -149,6 +150,9 @@ struct ClaudeHinweis: View {
 }
 
 extension PlanUebung {
+    /// Hinweis von Claude, falls es wirklich einen gibt.
+    var hinweisText: String? { (hinweis ?? "").isEmpty ? nil : hinweis }
+
     func ziel(_ u: Uebung) -> String {
         let bereich = von == bis ? von.kurz : "\(von.kurz)–\(bis.kurz)"
         return bereich + (u.mitZeit ? " Sek." : " Wdh.") + (u.proSeite ? " je Seite" : "")

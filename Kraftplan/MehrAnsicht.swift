@@ -13,6 +13,7 @@ struct MehrAnsicht: View {
     var body: some View {
         NavigationStack {
             Form {
+                Group {
                 Section {
                     if speicher.verbunden {
                         LabeledContent("Server", value: speicher.adresse)
@@ -60,6 +61,8 @@ struct MehrAnsicht: View {
                     LabeledContent("Fassung", value: "\(speicher.plan.version)")
                     if !speicher.plan.hinweis.isEmpty { Text(speicher.plan.hinweis).foregroundStyle(Farbe.leise) }
                 }
+                }
+                .listRowBackground(Farbe.karte)
             }
             .scrollContentBackground(.hidden)
             .grund()
