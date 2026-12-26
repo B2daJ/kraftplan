@@ -17,5 +17,10 @@
 	<false/>
 	<key>NSHealthShareUsageDescription</key>
 	<string>Kraftplan zeigt deinen Puls während des Trainings. Schlaf, Ruhepuls und Gewicht liest die App nur, wenn du das Teilen einschaltest.</string>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>Grund</string>
+	</dict>
 </dict>
 </plist>

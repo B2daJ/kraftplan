@@ -149,6 +149,9 @@ struct ClaudeHinweis: View {
 }
 
 extension PlanUebung {
+    /// Hinweis von Claude, falls es wirklich einen gibt.
+    var hinweisText: String? { (hinweis ?? "").isEmpty ? nil : hinweis }
+
     func ziel(_ u: Uebung) -> String {
         let bereich = von == bis ? von.kurz : "\(von.kurz)–\(bis.kurz)"
         return bereich + (u.mitZeit ? " Sek." : " Wdh.") + (u.proSeite ? " je Seite" : "")

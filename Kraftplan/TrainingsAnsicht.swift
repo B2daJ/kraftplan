@@ -98,7 +98,7 @@ struct TrainingAnsicht: View {
                             UebungsZeile(uebung: u, nr: e.nr, info: "\(e.saetze) × \(e.ziel(u)), \(e.pause) Sek. Pause")
                         }
                         .buttonStyle(.plain)
-                        if let h = e.hinweis { ClaudeHinweis(text: h) }
+                        if let h = e.hinweisText { ClaudeHinweis(text: h) }
                         Divider()
                     }
                 }
