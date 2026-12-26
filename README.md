@@ -1,1 +1,23 @@
-# kraftplan
+# Kraftplan
+
+iPhone-App für Krafttraining: Training wählen, Gewicht und Wiederholungen eintragen, Pausenuhr, animierte Übungen, Rückmeldung je Übung. Ab iOS 18.
+
+## Bauen
+
+Jeder Push auf `main` baut über GitHub Actions eine unsignierte IPA und veröffentlicht sie zusammen mit einer Quelle für BariStore. Das Repository muss öffentlich sein, damit BariStore die Datei laden kann. Es enthält nur die App und den Trainingsplan, keine Zugangsdaten.
+
+Quelle für BariStore: `https://github.com/B2daJ/kraftplan/releases/latest/download/quelle.json`
+
+## Kurzbefehl „Kraftplan Puls“
+
+BariStore vergibt beim Signieren kein Recht für Apple Health. Der Kurzbefehl liest den Puls und gibt ihn an die App weiter. Der Name muss genau `Kraftplan Puls` lauten.
+
+1. **Gesundheitsmessungen suchen**: Typ ist Herzfrequenz, Startdatum ist in den letzten 3 Stunden. Sortieren nach Startdatum, neueste zuerst. Limit 600.
+2. **Mit jedem wiederholen** (Gesundheitsmessungen). Darin **Text**: `[Startdatum];[Wert]`. Startdatum antippen, Datumsformat ISO 8601, Zeit einschließen an.
+3. **Text kombinieren** (Wiederholungsergebnisse), Trennzeichen eigenes: `|`
+4. **URL codieren** (kombinierter Text)
+5. **URLs öffnen**: `kraftplan://puls?d=[URL-codierter Text]`
+
+Danach in der App unter Mehr > Puls „Kurzbefehl testen“ antippen, Health-Zugriff erlauben und den Schalter „eingerichtet“ einschalten.
+
+Während des Trainings muss auf der Apple Watch „Krafttraining“ laufen, sonst misst sie den Puls nur alle paar Minuten.

@@ -1,0 +1,2325 @@
+[
+ {
+  "id": "goblet-squat",
+  "name": "Goblet Squat",
+  "gruppe": "Beine",
+  "primaer": [
+   "quadrizeps",
+   "gesaess"
+  ],
+  "sekundaer": [
+   "bauch",
+   "adduktoren"
+  ],
+  "geraet": "Kurzhantel oder Kettlebell",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Kniebeuge mit Gewicht vor der Brust. Das Gewicht vorn hilft dir, aufrecht zu bleiben.",
+  "schritte": [
+   "Gewicht mit beiden Händen dicht vor der Brust halten, Füße etwa schulterbreit, Fußspitzen leicht nach außen.",
+   "Bauch anspannen, Brust hoch.",
+   "Hüfte nach hinten unten senken, Knie folgen den Fußspitzen, bis die Ellbogen zwischen den Knien sind.",
+   "Über den ganzen Fuß nach oben drücken, bis Hüfte und Knie gestreckt sind."
+  ],
+  "fehler": [
+   "Fersen heben ab",
+   "Knie fallen nach innen",
+   "Oberkörper kippt nach vorn"
+  ],
+  "atmung": "Beim Absenken ein, beim Hochdrücken aus.",
+  "leichter": "Auf eine Bank absetzen und wieder aufstehen",
+  "animation": {
+   "dauer": 3.2,
+   "aktiv": [
+    "oberschenkel",
+    "po"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      100,
+      101
+     ],
+     "r": 3,
+     "h": [
+      13,
+      13
+     ],
+     "f": [
+      104,
+      180
+     ]
+    },
+    {
+     "t": 0.45,
+     "hip": [
+      80,
+      148
+     ],
+     "r": 27,
+     "h": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": 0.55,
+     "hip": [
+      80,
+      148
+     ],
+     "r": 27,
+     "h": [
+      14,
+      15
+     ]
+    },
+    {
+     "t": 1,
+     "hip": [
+      100,
+      101
+     ],
+     "r": 3,
+     "h": [
+      13,
+      13
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "kettlebell",
+     "an": "handR",
+     "oben": true
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "latziehen",
+  "name": "Latziehen",
+  "gruppe": "Rücken",
+  "primaer": [
+   "latissimus"
+  ],
+  "sekundaer": [
+   "bizeps",
+   "oberer_ruecken"
+  ],
+  "geraet": "Latzug",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Zug von oben für einen breiten Rücken.",
+  "schritte": [
+   "Knie unter das Polster, Stange etwas breiter als schulterbreit greifen.",
+   "Schulterblätter nach unten ziehen, Brust anheben.",
+   "Stange zur oberen Brust ziehen, Ellbogen zeigen nach unten.",
+   "Langsam nach oben führen, bis die Arme fast gestreckt sind."
+  ],
+  "fehler": [
+   "Mit Schwung nach hinten lehnen",
+   "Stange in den Nacken ziehen",
+   "Schultern zu den Ohren ziehen"
+  ],
+  "atmung": "Beim Ziehen aus, beim Zurückführen ein.",
+  "leichter": "Weniger Gewicht, enger Griff",
+  "animation": {
+   "dauer": 3.4,
+   "aktiv": [
+    "ruecken",
+    "oberarm"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      100,
+      138
+     ],
+     "r": -3,
+     "habs": [
+      108,
+      46
+     ],
+     "f": [
+      140,
+      178
+     ]
+    },
+    {
+     "t": 0.42,
+     "r": -12,
+     "habs": [
+      108,
+      88
+     ]
+    },
+    {
+     "t": 0.52,
+     "r": -12,
+     "habs": [
+      108,
+      88
+     ]
+    },
+    {
+     "t": 1,
+     "r": -3,
+     "habs": [
+      108,
+      46
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "linie",
+     "von": [
+      108,
+      9
+     ],
+     "bis": [
+      164,
+      9
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "linie",
+     "von": [
+      164,
+      9
+     ],
+     "bis": [
+      164,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "rechteck",
+     "x": 80,
+     "y": 146,
+     "b": 42,
+     "h": 7,
+     "r": 3,
+     "ton": "geraet"
+    },
+    {
+     "typ": "linie",
+     "von": [
+      100,
+      153
+     ],
+     "bis": [
+      100,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "rechteck",
+     "x": 120,
+     "y": 120,
+     "b": 18,
+     "h": 9,
+     "r": 4,
+     "ton": "geraet"
+    },
+    {
+     "typ": "rolle",
+     "x": 108,
+     "y": 9
+    },
+    {
+     "typ": "kabel",
+     "von": [
+      108,
+      9
+     ],
+     "an": "handR"
+    },
+    {
+     "typ": "griff",
+     "an": "handR"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "kh-bankdruecken",
+  "name": "Kurzhantel-Bankdrücken",
+  "gruppe": "Brust",
+  "primaer": [
+   "brust"
+  ],
+  "sekundaer": [
+   "trizeps",
+   "vordere_schulter"
+  ],
+  "geraet": "Flachbank, Kurzhanteln",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Drücken im Liegen für Brust, Schulter und Trizeps.",
+  "schritte": [
+   "Flach auf die Bank legen, Füße fest am Boden, Schulterblätter zusammen und nach unten.",
+   "Hanteln über der Brust halten, Arme fast gestreckt.",
+   "Langsam neben die Brust senken, Ellbogen etwa 45 Grad zum Körper.",
+   "Kraftvoll nach oben drücken, Handgelenke bleiben gerade."
+  ],
+  "fehler": [
+   "Ellbogen ganz nach außen",
+   "Schultern rollen nach vorn",
+   "Füße heben ab"
+  ],
+  "atmung": "Beim Senken ein, beim Drücken aus.",
+  "leichter": "Brustpresse am Gerät",
+  "animation": {
+   "dauer": 3.2,
+   "aktiv": [
+    "brust",
+    "oberarm"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      126,
+      132
+     ],
+     "r": -90,
+     "k": 0,
+     "habs": [
+      82,
+      85
+     ],
+     "f": [
+      158,
+      180
+     ]
+    },
+    {
+     "t": 0.45,
+     "habs": [
+      90,
+      117
+     ]
+    },
+    {
+     "t": 0.53,
+     "habs": [
+      90,
+      117
+     ]
+    },
+    {
+     "t": 1,
+     "habs": [
+      82,
+      85
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "rechteck",
+     "x": 48,
+     "y": 143,
+     "b": 84,
+     "h": 7,
+     "r": 3,
+     "ton": "geraet"
+    },
+    {
+     "typ": "linie",
+     "von": [
+      58,
+      150
+     ],
+     "bis": [
+      58,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "linie",
+     "von": [
+      122,
+      150
+     ],
+     "bis": [
+      122,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "hantel",
+     "an": "handR",
+     "ende": true
+    },
+    {
+     "typ": "hantel",
+     "an": "handL",
+     "ende": true
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "rumaenisches-kreuzheben",
+  "name": "Rumänisches Kreuzheben",
+  "gruppe": "Beine",
+  "primaer": [
+   "beinbeuger",
+   "gesaess"
+  ],
+  "sekundaer": [
+   "unterer_ruecken",
+   "unterarme"
+  ],
+  "geraet": "Kurzhanteln",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Hüftbeugung mit geradem Rücken für die Rückseite der Beine.",
+  "schritte": [
+   "Aufrecht stehen, Hanteln vor den Oberschenkeln, Knie leicht gebeugt.",
+   "Hüfte nach hinten schieben, Rücken bleibt gerade.",
+   "Hanteln nah an den Beinen bis etwa Mitte Schienbein senken, bis du eine Dehnung spürst.",
+   "Hüfte nach vorn bringen und aufrichten, oben Gesäß anspannen."
+  ],
+  "fehler": [
+   "Runder Rücken",
+   "Hanteln weit vor dem Körper",
+   "Aus den Knien statt aus der Hüfte bewegen"
+  ],
+  "atmung": "Beim Senken ein, beim Aufrichten aus.",
+  "leichter": "Rückenstrecker-Bank ohne Gewicht",
+  "animation": {
+   "dauer": 3.6,
+   "aktiv": [
+    "beinbeuger",
+    "po"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      100,
+      101.5
+     ],
+     "r": 1,
+     "k": 0,
+     "h": [
+      7,
+      46
+     ],
+     "f": [
+      102,
+      180
+     ]
+    },
+    {
+     "t": 0.45,
+     "hip": [
+      76,
+      109
+     ],
+     "r": 74,
+     "k": -10,
+     "h": [
+      -10,
+      46
+     ]
+    },
+    {
+     "t": 0.53,
+     "hip": [
+      76,
+      109
+     ],
+     "r": 74,
+     "k": -10,
+     "h": [
+      -10,
+      46
+     ]
+    },
+    {
+     "t": 1,
+     "hip": [
+      100,
+      101.5
+     ],
+     "r": 1,
+     "k": 0,
+     "h": [
+      7,
+      46
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "hantel",
+     "an": "handR",
+     "ende": true
+    },
+    {
+     "typ": "hantel",
+     "an": "handL",
+     "ende": true
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "farmers-walk",
+  "name": "Farmer’s Walk",
+  "gruppe": "Ganzkörper",
+  "primaer": [
+   "unterarme",
+   "oberer_ruecken"
+  ],
+  "sekundaer": [
+   "bauch",
+   "gesaess",
+   "waden"
+  ],
+  "geraet": "Schwere Kurzhanteln",
+  "einheit": "kg_sek",
+  "proSeite": false,
+  "kurz": "Schwere Hanteln tragen. Trainiert Griff, Rumpf und Haltung.",
+  "schritte": [
+   "Hanteln mit geradem Rücken vom Boden aufheben.",
+   "Aufrecht stehen, Schultern tief, Bauch fest.",
+   "Mit kurzen, kontrollierten Schritten gehen.",
+   "Hanteln am Ende sauber aus der Hüfte absetzen."
+  ],
+  "fehler": [
+   "Oberkörper schwankt",
+   "Schultern hochgezogen",
+   "Zu große Schritte"
+  ],
+  "atmung": "Gleichmäßig weiteratmen.",
+  "leichter": "Leichtere Hanteln oder kürzere Zeit",
+  "animation": {
+   "dauer": 1.5,
+   "aktiv": [
+    "unterarm",
+    "ruecken"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      110,
+      103
+     ],
+     "r": 2,
+     "h": [
+      3,
+      47
+     ],
+     "fR": [
+      130,
+      180
+     ],
+     "fL": [
+      88,
+      175
+     ],
+     "wL": 35
+    },
+    {
+     "t": 0.25,
+     "hip": [
+      110,
+      101
+     ],
+     "fR": [
+      109,
+      180
+     ],
+     "fL": [
+      102,
+      166
+     ],
+     "wL": 20
+    },
+    {
+     "t": 0.5,
+     "hip": [
+      110,
+      103
+     ],
+     "fR": [
+      88,
+      175
+     ],
+     "fL": [
+      130,
+      180
+     ],
+     "wR": 35,
+     "wL": 0
+    },
+    {
+     "t": 0.75,
+     "hip": [
+      110,
+      101
+     ],
+     "fR": [
+      102,
+      166
+     ],
+     "fL": [
+      109,
+      180
+     ],
+     "wR": 20
+    },
+    {
+     "t": 1,
+     "hip": [
+      110,
+      103
+     ],
+     "fR": [
+      130,
+      180
+     ],
+     "fL": [
+      88,
+      175
+     ],
+     "wR": 0,
+     "wL": 35
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "laufboden",
+     "weg": 84
+    },
+    {
+     "typ": "hantel",
+     "an": "handR"
+    },
+    {
+     "typ": "hantel",
+     "an": "handL"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "plank",
+  "name": "Unterarmstütz (Plank)",
+  "gruppe": "Bauch",
+  "primaer": [
+   "bauch"
+  ],
+  "sekundaer": [
+   "schraeger_bauch",
+   "vordere_schulter",
+   "gesaess"
+  ],
+  "geraet": "Matte",
+  "einheit": "sek",
+  "proSeite": false,
+  "kurz": "Halteübung für einen stabilen Rumpf.",
+  "schritte": [
+   "Ellbogen unter die Schultern, Unterarme parallel.",
+   "Füße aufstellen, Körper bildet eine Linie von Kopf bis Ferse.",
+   "Gesäß anspannen, Rippen Richtung Becken ziehen.",
+   "Position halten und ruhig weiteratmen."
+  ],
+  "fehler": [
+   "Hüfte hängt durch",
+   "Gesäß zu hoch",
+   "Luft anhalten"
+  ],
+  "atmung": "Ruhig und flach weiteratmen.",
+  "leichter": "Auf den Knien halten",
+  "animation": {
+   "dauer": 3.6,
+   "aktiv": [
+    "bauch"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      112,
+      161
+     ],
+     "r": 78,
+     "k": 6,
+     "habs": [
+      181,
+      180
+     ],
+     "fR": [
+      33,
+      174
+     ],
+     "fL": [
+      33.5,
+      174
+     ],
+     "w": 80
+    },
+    {
+     "t": 0.5,
+     "hip": [
+      112,
+      158.5
+     ],
+     "r": 80
+    },
+    {
+     "t": 1,
+     "hip": [
+      112,
+      161
+     ],
+     "r": 78
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "rechteck",
+     "x": 20,
+     "y": 185,
+     "b": 190,
+     "h": 4,
+     "r": 2,
+     "ton": "geraet"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "beinpresse",
+  "name": "Beinpresse",
+  "gruppe": "Beine",
+  "primaer": [
+   "quadrizeps",
+   "gesaess"
+  ],
+  "sekundaer": [
+   "beinbeuger",
+   "waden"
+  ],
+  "geraet": "Beinpresse",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Beindrücken am Gerät. Der Rücken ist dabei abgestützt.",
+  "schritte": [
+   "Rücken und Gesäß fest ans Polster, Füße schulterbreit auf die Platte.",
+   "Sicherung lösen, Knie bleiben leicht gebeugt.",
+   "Gewicht langsam senken, bis die Knie etwa 90 Grad gebeugt sind.",
+   "Über den ganzen Fuß wegdrücken, Knie nicht ganz durchstrecken."
+  ],
+  "fehler": [
+   "Gesäß löst sich vom Polster",
+   "Knie fallen nach innen",
+   "Knie oben durchgedrückt"
+  ],
+  "atmung": "Beim Senken ein, beim Drücken aus.",
+  "leichter": "Weniger Bewegungsumfang",
+  "animation": {
+   "dauer": 3.4,
+   "aktiv": [
+    "oberschenkel",
+    "po"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      84,
+      152
+     ],
+     "r": -48,
+     "k": 12,
+     "habs": [
+      88,
+      160
+     ],
+     "f": [
+      137,
+      99
+     ],
+     "w": -135
+    },
+    {
+     "t": 0.45,
+     "f": [
+      114,
+      122
+     ]
+    },
+    {
+     "t": 0.53,
+     "f": [
+      114,
+      122
+     ]
+    },
+    {
+     "t": 1,
+     "f": [
+      137,
+      99
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "linie",
+     "von": [
+      112,
+      176
+     ],
+     "bis": [
+      206,
+      82
+     ],
+     "breite": 5
+    },
+    {
+     "typ": "linie",
+     "von": [
+      206,
+      82
+     ],
+     "bis": [
+      206,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "linie",
+     "von": [
+      112,
+      176
+     ],
+     "bis": [
+      60,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "polster",
+     "von": [
+      84,
+      166
+     ],
+     "bis": [
+      32,
+      120
+     ],
+     "breite": 9
+    },
+    {
+     "typ": "polster",
+     "von": [
+      78,
+      166
+     ],
+     "bis": [
+      104,
+      172
+     ],
+     "breite": 9
+    },
+    {
+     "typ": "schlitten",
+     "an": "fussR",
+     "richtung": -45
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "kabelrudern",
+  "name": "Kabelrudern sitzend",
+  "gruppe": "Rücken",
+  "primaer": [
+   "oberer_ruecken",
+   "latissimus"
+  ],
+  "sekundaer": [
+   "bizeps",
+   "hintere_schulter"
+  ],
+  "geraet": "Kabelzug",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Waagerechter Zug für einen kräftigen Rücken und gute Haltung.",
+  "schritte": [
+   "Aufrecht sitzen, Füße an die Platte, Knie leicht gebeugt.",
+   "Arme gestreckt, Schulterblätter kurz nach vorn gleiten lassen.",
+   "Griff zum Bauch ziehen, Ellbogen nah am Körper, Schulterblätter zusammen.",
+   "Langsam zurückführen, Rücken bleibt gerade."
+  ],
+  "fehler": [
+   "Mit dem Oberkörper schaukeln",
+   "Runder Rücken",
+   "Schultern hochziehen"
+  ],
+  "atmung": "Beim Ziehen aus, beim Zurückführen ein.",
+  "leichter": "Leichteres Gewicht",
+  "animation": {
+   "dauer": 3.2,
+   "aktiv": [
+    "ruecken",
+    "oberarm"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      84,
+      150
+     ],
+     "r": 9,
+     "habs": [
+      137,
+      122
+     ],
+     "f": [
+      146,
+      152
+     ],
+     "w": -80
+    },
+    {
+     "t": 0.42,
+     "r": -5,
+     "habs": [
+      101,
+      127
+     ]
+    },
+    {
+     "t": 0.52,
+     "r": -5,
+     "habs": [
+      101,
+      127
+     ]
+    },
+    {
+     "t": 1,
+     "r": 9,
+     "habs": [
+      137,
+      122
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "rechteck",
+     "x": 52,
+     "y": 159,
+     "b": 64,
+     "h": 7,
+     "r": 3,
+     "ton": "geraet"
+    },
+    {
+     "typ": "linie",
+     "von": [
+      66,
+      166
+     ],
+     "bis": [
+      66,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "linie",
+     "von": [
+      104,
+      166
+     ],
+     "bis": [
+      104,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "linie",
+     "von": [
+      154,
+      134
+     ],
+     "bis": [
+      154,
+      168
+     ],
+     "breite": 5
+    },
+    {
+     "typ": "linie",
+     "von": [
+      206,
+      60
+     ],
+     "bis": [
+      206,
+      185
+     ],
+     "breite": 6
+    },
+    {
+     "typ": "rolle",
+     "x": 206,
+     "y": 122
+    },
+    {
+     "typ": "kabel",
+     "von": [
+      206,
+      122
+     ],
+     "an": "handR"
+    },
+    {
+     "typ": "griff",
+     "an": "handR"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "schulterdruecken",
+  "name": "Schulterdrücken sitzend",
+  "gruppe": "Schulter",
+  "primaer": [
+   "vordere_schulter",
+   "seitliche_schulter"
+  ],
+  "sekundaer": [
+   "trizeps",
+   "oberer_ruecken"
+  ],
+  "geraet": "Kurzhanteln, Bank mit Lehne",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Drücken über Kopf für die Schultern.",
+  "schritte": [
+   "Rücken an die Lehne, Füße fest am Boden, Hanteln auf Schulterhöhe.",
+   "Bauch anspannen, Rippen unten lassen.",
+   "Hanteln nach oben drücken, bis die Arme fast gestreckt sind.",
+   "Langsam bis auf Schulterhöhe senken."
+  ],
+  "fehler": [
+   "Hohlkreuz",
+   "Hanteln weit vor dem Körper",
+   "Kopf nach vorn schieben"
+  ],
+  "atmung": "Beim Drücken aus, beim Senken ein.",
+  "leichter": "Schulterpresse am Gerät",
+  "animation": {
+   "dauer": 3.2,
+   "aktiv": [
+    "schulter",
+    "oberarm"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      104,
+      138
+     ],
+     "r": -6,
+     "h": [
+      15,
+      -5
+     ],
+     "f": [
+      144,
+      178
+     ]
+    },
+    {
+     "t": 0.42,
+     "h": [
+      4,
+      -47
+     ]
+    },
+    {
+     "t": 0.52,
+     "h": [
+      4,
+      -47
+     ]
+    },
+    {
+     "t": 1,
+     "h": [
+      15,
+      -5
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "rechteck",
+     "x": 84,
+     "y": 147,
+     "b": 44,
+     "h": 7,
+     "r": 3,
+     "ton": "geraet"
+    },
+    {
+     "typ": "polster",
+     "von": [
+      88,
+      142
+     ],
+     "bis": [
+      82,
+      84
+     ],
+     "breite": 8
+    },
+    {
+     "typ": "linie",
+     "von": [
+      104,
+      154
+     ],
+     "bis": [
+      104,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "hantel",
+     "an": "handR",
+     "ende": true
+    },
+    {
+     "typ": "hantel",
+     "an": "handL",
+     "ende": true
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "ausfallschritt-rueckwaerts",
+  "name": "Ausfallschritt rückwärts",
+  "gruppe": "Beine",
+  "primaer": [
+   "quadrizeps",
+   "gesaess"
+  ],
+  "sekundaer": [
+   "beinbeuger",
+   "adduktoren",
+   "bauch"
+  ],
+  "geraet": "Kurzhanteln",
+  "einheit": "kg_wdh",
+  "proSeite": true,
+  "kurz": "Schritt nach hinten. Schont die Knie mehr als der Schritt nach vorn.",
+  "schritte": [
+   "Aufrecht stehen, Hanteln hängen seitlich.",
+   "Einen großen Schritt nach hinten machen und auf dem Fußballen aufsetzen.",
+   "Senkrecht absenken, bis das hintere Knie knapp über dem Boden ist.",
+   "Über den vorderen Fuß hochdrücken und das Bein zurückholen."
+  ],
+  "fehler": [
+   "Vorderes Knie kippt nach innen",
+   "Schritt zu kurz",
+   "Oberkörper fällt nach vorn"
+  ],
+  "atmung": "Beim Absenken ein, beim Hochdrücken aus.",
+  "leichter": "Ohne Gewicht und mit Halt",
+  "animation": {
+   "dauer": 3.4,
+   "aktiv": [
+    "oberschenkel",
+    "po"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      120,
+      101.5
+     ],
+     "r": 2,
+     "h": [
+      3,
+      47
+     ],
+     "fR": [
+      122,
+      180
+     ],
+     "fL": [
+      122,
+      180
+     ],
+     "wL": 0
+    },
+    {
+     "t": 0.22,
+     "hip": [
+      112,
+      108
+     ],
+     "r": 5,
+     "fL": [
+      70,
+      166
+     ],
+     "wL": 40
+    },
+    {
+     "t": 0.45,
+     "hip": [
+      94,
+      139
+     ],
+     "r": 7,
+     "fL": [
+      46,
+      172
+     ],
+     "wL": 70
+    },
+    {
+     "t": 0.55,
+     "hip": [
+      94,
+      139
+     ],
+     "r": 7,
+     "fL": [
+      46,
+      172
+     ],
+     "wL": 70
+    },
+    {
+     "t": 0.8,
+     "hip": [
+      112,
+      108
+     ],
+     "r": 5,
+     "fL": [
+      70,
+      166
+     ],
+     "wL": 40
+    },
+    {
+     "t": 1,
+     "hip": [
+      120,
+      101.5
+     ],
+     "r": 2,
+     "fL": [
+      122,
+      180
+     ],
+     "wL": 0
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "hantel",
+     "an": "handR"
+    },
+    {
+     "typ": "hantel",
+     "an": "handL"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "face-pulls",
+  "name": "Face Pulls",
+  "gruppe": "Schulter",
+  "primaer": [
+   "hintere_schulter",
+   "oberer_ruecken"
+  ],
+  "sekundaer": [
+   "seitliche_schulter",
+   "bizeps"
+  ],
+  "geraet": "Kabelzug mit Seil",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Zug zum Gesicht für hintere Schulter und Haltung.",
+  "schritte": [
+   "Seil auf etwa Augenhöhe einstellen, einen Schritt zurückgehen.",
+   "Arme gestreckt, Bauch fest.",
+   "Seil zur Stirn ziehen, Ellbogen hoch und nach außen, Daumen zeigen nach hinten.",
+   "Kurz halten, langsam zurückführen."
+  ],
+  "fehler": [
+   "Zu viel Gewicht",
+   "Ellbogen fallen nach unten",
+   "Hohlkreuz"
+  ],
+  "atmung": "Beim Ziehen aus, beim Zurückführen ein.",
+  "leichter": "Leichteres Gewicht",
+  "animation": {
+   "dauer": 3.2,
+   "aktiv": [
+    "schulter",
+    "ruecken"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      88,
+      103
+     ],
+     "r": -2,
+     "habs": [
+      134,
+      56
+     ],
+     "fR": [
+      102,
+      180
+     ],
+     "fL": [
+      74,
+      180
+     ]
+    },
+    {
+     "t": 0.42,
+     "r": -5,
+     "habs": [
+      90,
+      43
+     ]
+    },
+    {
+     "t": 0.54,
+     "r": -5,
+     "habs": [
+      90,
+      43
+     ]
+    },
+    {
+     "t": 1,
+     "r": -2,
+     "habs": [
+      134,
+      56
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "linie",
+     "von": [
+      206,
+      14
+     ],
+     "bis": [
+      206,
+      185
+     ],
+     "breite": 6
+    },
+    {
+     "typ": "rolle",
+     "x": 206,
+     "y": 46
+    },
+    {
+     "typ": "kabel",
+     "von": [
+      206,
+      46
+     ],
+     "an": "handR"
+    },
+    {
+     "typ": "griff",
+     "an": "handR"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": 1
+  }
+ },
+ {
+  "id": "pallof-press",
+  "name": "Pallof Press",
+  "gruppe": "Bauch",
+  "primaer": [
+   "schraeger_bauch",
+   "bauch"
+  ],
+  "sekundaer": [
+   "vordere_schulter",
+   "gesaess"
+  ],
+  "geraet": "Kabelzug",
+  "einheit": "kg_wdh",
+  "proSeite": true,
+  "kurz": "Rumpfübung gegen Verdrehung. Das Kabel zieht zur Seite, du bleibst gerade.",
+  "schritte": [
+   "Seitlich zum Kabelzug stehen, Griff mit beiden Händen vor der Brust.",
+   "Füße schulterbreit, Knie leicht gebeugt, Bauch fest.",
+   "Hände gerade nach vorn drücken und 2 Sekunden halten.",
+   "Langsam zur Brust zurückführen. Danach Seite wechseln."
+  ],
+  "fehler": [
+   "Becken dreht mit",
+   "Schultern hochgezogen",
+   "Zu nah oder zu schwer eingestellt"
+  ],
+  "atmung": "Beim Drücken aus, beim Zurückführen ein.",
+  "leichter": "Näher am Kabel stehen, weniger Gewicht",
+  "animation": {
+   "dauer": 3.8,
+   "aktiv": [
+    "bauch"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      96,
+      105
+     ],
+     "r": 4,
+     "h": [
+      14,
+      16
+     ],
+     "fR": [
+      104,
+      180
+     ],
+     "fL": [
+      90,
+      180
+     ]
+    },
+    {
+     "t": 0.35,
+     "h": [
+      46,
+      15
+     ]
+    },
+    {
+     "t": 0.62,
+     "h": [
+      46,
+      15
+     ]
+    },
+    {
+     "t": 1,
+     "h": [
+      14,
+      16
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "kabel",
+     "von": [
+      190,
+      199
+     ],
+     "an": "handR"
+    },
+    {
+     "typ": "griff",
+     "an": "handR"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1,
+   "hinweis": "Das Kabel kommt von der Seite, hier von vorn gesehen."
+  }
+ },
+ {
+  "id": "kettlebell-swing",
+  "name": "Kettlebell Swing",
+  "gruppe": "Ganzkörper",
+  "primaer": [
+   "gesaess",
+   "beinbeuger"
+  ],
+  "sekundaer": [
+   "unterer_ruecken",
+   "bauch",
+   "unterarme"
+  ],
+  "geraet": "Kettlebell",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Schwung aus der Hüfte. Die Arme führen nur.",
+  "schritte": [
+   "Kettlebell etwa eine Fußlänge vor dir greifen, Rücken gerade.",
+   "Zwischen den Beinen nach hinten schwingen, Hüfte geht zurück.",
+   "Hüfte schnell strecken, die Kettlebell schwingt bis Brusthöhe.",
+   "Sie fallen lassen und mit der Hüfte abfangen."
+  ],
+  "fehler": [
+   "Mit den Armen heben",
+   "Kniebeuge statt Hüftbeugung",
+   "Runder Rücken"
+  ],
+  "atmung": "Beim Hüftstrecken kurz und kräftig aus.",
+  "leichter": "Leichtere Kettlebell oder Kreuzheben mit Kettlebell",
+  "animation": {
+   "dauer": 1.9,
+   "aktiv": [
+    "po",
+    "beinbeuger"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      78,
+      112
+     ],
+     "r": 66,
+     "k": -14,
+     "h": [
+      -34,
+      31
+     ],
+     "f": [
+      102,
+      180
+     ]
+    },
+    {
+     "t": 0.25,
+     "hip": [
+      92,
+      104
+     ],
+     "r": 28,
+     "k": -5,
+     "h": [
+      17,
+      45
+     ]
+    },
+    {
+     "t": 0.45,
+     "hip": [
+      101,
+      101.5
+     ],
+     "r": -4,
+     "k": 0,
+     "h": [
+      47,
+      4
+     ]
+    },
+    {
+     "t": 0.55,
+     "hip": [
+      101,
+      101.5
+     ],
+     "r": -4,
+     "k": 0,
+     "h": [
+      47,
+      2
+     ]
+    },
+    {
+     "t": 0.77,
+     "hip": [
+      92,
+      104
+     ],
+     "r": 28,
+     "k": -5,
+     "h": [
+      17,
+      45
+     ]
+    },
+    {
+     "t": 1,
+     "hip": [
+      78,
+      112
+     ],
+     "r": 66,
+     "k": -14,
+     "h": [
+      -34,
+      31
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "kettlebell",
+     "an": "handR",
+     "arm": true
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "liegestuetz",
+  "name": "Liegestütz",
+  "gruppe": "Brust",
+  "primaer": [
+   "brust",
+   "trizeps"
+  ],
+  "sekundaer": [
+   "vordere_schulter",
+   "bauch"
+  ],
+  "geraet": "Körpergewicht",
+  "einheit": "wdh",
+  "proSeite": false,
+  "kurz": "Drücken mit dem eigenen Körpergewicht.",
+  "schritte": [
+   "Hände etwas breiter als schulterbreit unter den Schultern aufsetzen.",
+   "Körper bildet eine feste Linie, Gesäß und Bauch angespannt.",
+   "Brust bis knapp über den Boden senken, Ellbogen etwa 45 Grad.",
+   "Den ganzen Körper als Einheit hochdrücken."
+  ],
+  "fehler": [
+   "Hüfte hängt durch",
+   "Ellbogen ganz nach außen",
+   "Halbe Bewegung"
+  ],
+  "atmung": "Beim Senken ein, beim Drücken aus.",
+  "leichter": "Hände auf eine Bank setzen",
+  "animation": {
+   "dauer": 2.8,
+   "aktiv": [
+    "brust",
+    "oberarm"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      110,
+      149
+     ],
+     "r": 71,
+     "k": 4,
+     "habs": [
+      156,
+      182
+     ],
+     "fR": [
+      34.5,
+      175
+     ],
+     "fL": [
+      35,
+      175
+     ],
+     "w": 80
+    },
+    {
+     "t": 0.45,
+     "hip": [
+      112,
+      168
+     ],
+     "r": 84,
+     "k": 0,
+     "fR": [
+      32.5,
+      175
+     ],
+     "fL": [
+      33,
+      175
+     ]
+    },
+    {
+     "t": 0.52,
+     "hip": [
+      112,
+      168
+     ],
+     "r": 84,
+     "k": 0,
+     "fR": [
+      32.5,
+      175
+     ],
+     "fL": [
+      33,
+      175
+     ]
+    },
+    {
+     "t": 1,
+     "hip": [
+      110,
+      149
+     ],
+     "r": 71,
+     "k": 4,
+     "fR": [
+      34.5,
+      175
+     ],
+     "fL": [
+      35,
+      175
+     ]
+    }
+   ],
+   "requisiten": [],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "step-ups",
+  "name": "Step-ups auf Box",
+  "gruppe": "Beine",
+  "primaer": [
+   "quadrizeps",
+   "gesaess"
+  ],
+  "sekundaer": [
+   "beinbeuger",
+   "waden"
+  ],
+  "geraet": "Box oder Bank, Kurzhanteln",
+  "einheit": "kg_wdh",
+  "proSeite": true,
+  "kurz": "Aufsteigen auf eine Box. Trainiert jedes Bein einzeln.",
+  "schritte": [
+   "Den ganzen Fuß auf die Box setzen, Hanteln hängen seitlich.",
+   "Oberkörper leicht nach vorn, Gewicht auf den oberen Fuß bringen.",
+   "Nur über das obere Bein hochdrücken, bis du aufrecht stehst.",
+   "Kontrolliert mit demselben Bein absenken."
+  ],
+  "fehler": [
+   "Mit dem unteren Bein abstoßen",
+   "Nur die Zehen auf der Box",
+   "Knie kippt nach innen"
+  ],
+  "atmung": "Beim Hochdrücken aus, beim Absenken ein.",
+  "leichter": "Niedrigere Box, ohne Gewicht",
+  "animation": {
+   "dauer": 3.4,
+   "aktiv": [
+    "oberschenkel",
+    "po"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      90,
+      102
+     ],
+     "r": 8,
+     "h": [
+      3,
+      47
+     ],
+     "fR": [
+      134,
+      154
+     ],
+     "fL": [
+      86,
+      180
+     ],
+     "wL": 0
+    },
+    {
+     "t": 0.2,
+     "hip": [
+      106,
+      97
+     ],
+     "r": 20,
+     "fL": [
+      86,
+      177
+     ],
+     "wL": 30
+    },
+    {
+     "t": 0.38,
+     "hip": [
+      126,
+      81
+     ],
+     "r": 9,
+     "fL": [
+      116,
+      150
+     ],
+     "wL": 20
+    },
+    {
+     "t": 0.48,
+     "hip": [
+      134,
+      75.5
+     ],
+     "r": 1,
+     "fL": [
+      136,
+      154
+     ],
+     "wL": 0
+    },
+    {
+     "t": 0.56,
+     "hip": [
+      134,
+      75.5
+     ],
+     "r": 1,
+     "fL": [
+      136,
+      154
+     ],
+     "wL": 0
+    },
+    {
+     "t": 0.72,
+     "hip": [
+      122,
+      85
+     ],
+     "r": 12,
+     "fL": [
+      108,
+      152
+     ],
+     "wL": 20
+    },
+    {
+     "t": 0.88,
+     "hip": [
+      102,
+      98
+     ],
+     "r": 17,
+     "fL": [
+      86,
+      177
+     ],
+     "wL": 25
+    },
+    {
+     "t": 1,
+     "hip": [
+      90,
+      102
+     ],
+     "r": 8,
+     "fL": [
+      86,
+      180
+     ],
+     "wL": 0
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "rechteck",
+     "x": 116,
+     "y": 159,
+     "b": 54,
+     "h": 26,
+     "r": 3,
+     "ton": "geraet"
+    },
+    {
+     "typ": "hantel",
+     "an": "handR"
+    },
+    {
+     "typ": "hantel",
+     "an": "handL"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "kh-rudern",
+  "name": "Kurzhantel-Rudern einarmig",
+  "gruppe": "Rücken",
+  "primaer": [
+   "latissimus",
+   "oberer_ruecken"
+  ],
+  "sekundaer": [
+   "bizeps",
+   "hintere_schulter"
+  ],
+  "geraet": "Kurzhantel, Bank",
+  "einheit": "kg_wdh",
+  "proSeite": true,
+  "kurz": "Einarmiger Zug mit abgestütztem Oberkörper.",
+  "schritte": [
+   "Mit einer Hand auf der Bank abstützen, Rücken gerade und fast waagerecht.",
+   "Hantel hängt unter der Schulter.",
+   "Ellbogen nah am Körper nach hinten oben ziehen, Hantel zur Hüfte.",
+   "Langsam bis zur vollen Streckung senken. Danach Seite wechseln."
+  ],
+  "fehler": [
+   "Oberkörper dreht auf",
+   "Schulter zum Ohr ziehen",
+   "Hantel zur Brust statt zur Hüfte"
+  ],
+  "atmung": "Beim Ziehen aus, beim Senken ein.",
+  "leichter": "Brust auf einer Schrägbank ablegen",
+  "animation": {
+   "dauer": 3,
+   "aktiv": [
+    "ruecken",
+    "oberarm"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      80,
+      110
+     ],
+     "r": 73,
+     "k": -6,
+     "hR": [
+      -2,
+      47
+     ],
+     "hLabs": [
+      136,
+      140
+     ],
+     "fR": [
+      64,
+      180
+     ],
+     "fL": [
+      98,
+      180
+     ]
+    },
+    {
+     "t": 0.42,
+     "hR": [
+      -24,
+      15
+     ]
+    },
+    {
+     "t": 0.52,
+     "hR": [
+      -24,
+      15
+     ]
+    },
+    {
+     "t": 1,
+     "hR": [
+      -2,
+      47
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "rechteck",
+     "x": 114,
+     "y": 145,
+     "b": 74,
+     "h": 7,
+     "r": 3,
+     "ton": "geraet"
+    },
+    {
+     "typ": "linie",
+     "von": [
+      124,
+      152
+     ],
+     "bis": [
+      124,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "linie",
+     "von": [
+      178,
+      152
+     ],
+     "bis": [
+      178,
+      185
+     ],
+     "breite": 4
+    },
+    {
+     "typ": "hantel",
+     "an": "handR"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "thruster",
+  "name": "Kurzhantel-Thruster",
+  "gruppe": "Ganzkörper",
+  "primaer": [
+   "quadrizeps",
+   "vordere_schulter"
+  ],
+  "sekundaer": [
+   "gesaess",
+   "trizeps",
+   "bauch"
+  ],
+  "geraet": "Kurzhanteln",
+  "einheit": "kg_wdh",
+  "proSeite": false,
+  "kurz": "Kniebeuge und Schulterdrücken in einer Bewegung.",
+  "schritte": [
+   "Hanteln auf Schulterhöhe, Füße schulterbreit.",
+   "In die Kniebeuge gehen, Brust bleibt oben.",
+   "Kraftvoll aufstehen und den Schwung der Beine nutzen.",
+   "Hanteln über Kopf drücken, dann auf Schulterhöhe zurück und direkt weiter."
+  ],
+  "fehler": [
+   "Drücken, bevor die Hüfte gestreckt ist",
+   "Hohlkreuz oben",
+   "Fersen heben ab"
+  ],
+  "atmung": "Unten ein, beim Hochdrücken aus.",
+  "leichter": "Nur die Kniebeuge machen",
+  "animation": {
+   "dauer": 3.4,
+   "aktiv": [
+    "oberschenkel",
+    "schulter"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      100,
+      102
+     ],
+     "r": 2,
+     "h": [
+      14,
+      -3
+     ],
+     "f": [
+      104,
+      180
+     ]
+    },
+    {
+     "t": 0.33,
+     "hip": [
+      80,
+      148
+     ],
+     "r": 24,
+     "h": [
+      15,
+      -3
+     ]
+    },
+    {
+     "t": 0.4,
+     "hip": [
+      80,
+      148
+     ],
+     "r": 24,
+     "h": [
+      15,
+      -3
+     ]
+    },
+    {
+     "t": 0.6,
+     "hip": [
+      100,
+      102
+     ],
+     "r": 2,
+     "h": [
+      13,
+      -8
+     ]
+    },
+    {
+     "t": 0.75,
+     "hip": [
+      100,
+      102
+     ],
+     "r": 0,
+     "h": [
+      4,
+      -46
+     ]
+    },
+    {
+     "t": 0.82,
+     "hip": [
+      100,
+      102
+     ],
+     "r": 0,
+     "h": [
+      4,
+      -46
+     ]
+    },
+    {
+     "t": 1,
+     "hip": [
+      100,
+      102
+     ],
+     "r": 2,
+     "h": [
+      14,
+      -3
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "hantel",
+     "an": "handR",
+     "ende": true
+    },
+    {
+     "typ": "hantel",
+     "an": "handL",
+     "ende": true
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ },
+ {
+  "id": "dead-bug",
+  "name": "Dead Bug",
+  "gruppe": "Bauch",
+  "primaer": [
+   "bauch"
+  ],
+  "sekundaer": [
+   "schraeger_bauch",
+   "hueftbeuger"
+  ],
+  "geraet": "Matte",
+  "einheit": "wdh",
+  "proSeite": true,
+  "kurz": "Gegengleich Arm und Bein strecken, der untere Rücken bleibt am Boden.",
+  "schritte": [
+   "Auf den Rücken legen, Arme senkrecht nach oben, Knie über der Hüfte.",
+   "Unteren Rücken fest in den Boden drücken.",
+   "Einen Arm nach hinten und das gegenüberliegende Bein nach vorn strecken.",
+   "Langsam zurück und die Seite wechseln."
+  ],
+  "fehler": [
+   "Unterer Rücken hebt ab",
+   "Zu schnell",
+   "Luft anhalten"
+  ],
+  "atmung": "Beim Strecken aus, beim Zurückholen ein.",
+  "leichter": "Nur die Beine bewegen",
+  "animation": {
+   "dauer": 5,
+   "aktiv": [
+    "bauch"
+   ],
+   "frames": [
+    {
+     "t": 0,
+     "hip": [
+      122,
+      173
+     ],
+     "r": -90,
+     "k": 0,
+     "hRabs": [
+      79,
+      125
+     ],
+     "hLabs": [
+      79,
+      125
+     ],
+     "fR": [
+      162,
+      134
+     ],
+     "fL": [
+      162,
+      134
+     ],
+     "w": -60
+    },
+    {
+     "t": 0.22,
+     "hLabs": [
+      32,
+      160
+     ],
+     "fR": [
+      198,
+      163
+     ]
+    },
+    {
+     "t": 0.28,
+     "hLabs": [
+      32,
+      160
+     ],
+     "fR": [
+      198,
+      163
+     ]
+    },
+    {
+     "t": 0.5,
+     "hLabs": [
+      79,
+      125
+     ],
+     "fR": [
+      162,
+      134
+     ]
+    },
+    {
+     "t": 0.72,
+     "hRabs": [
+      32,
+      160
+     ],
+     "fL": [
+      198,
+      163
+     ]
+    },
+    {
+     "t": 0.78,
+     "hRabs": [
+      32,
+      160
+     ],
+     "fL": [
+      198,
+      163
+     ]
+    },
+    {
+     "t": 1,
+     "hRabs": [
+      79,
+      125
+     ],
+     "fL": [
+      162,
+      134
+     ]
+    }
+   ],
+   "requisiten": [
+    {
+     "typ": "rechteck",
+     "x": 20,
+     "y": 185,
+     "b": 200,
+     "h": 4,
+     "r": 2,
+     "ton": "geraet"
+    }
+   ],
+   "knie": 1,
+   "ellbogen": -1
+  }
+ }
+]

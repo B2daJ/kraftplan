@@ -1,0 +1,250 @@
+{
+ "version": 1,
+ "name": "Kraftplan",
+ "hinweis": "Zusammengelegt aus dem Kraftausdauer-Plan und dem Coach-Plan, ohne Cardio. Woche 1 mit 2 Sätzen, danach 3 Sätze.",
+ "trainings": [
+  {
+   "id": "a",
+   "name": "Ganzkörper A",
+   "fokus": "Beine und Brust",
+   "tag": "Montag",
+   "minuten": 40,
+   "archiviert": false,
+   "aufwaermen": [
+    "20 Kniebeugen ohne Gewicht, langsam",
+    "10 Hüftbeugen mit Stock",
+    "10 Armkreisen vor und zurück",
+    "Je 1 leichter Satz Goblet Squat und Latziehen"
+   ],
+   "abkuehlen": [
+    "Oberschenkelrückseite dehnen, 30 Sek. je Seite",
+    "Hüftbeuger dehnen, 30 Sek. je Seite",
+    "Brust dehnen, 30 Sek."
+   ],
+   "uebungen": [
+    {
+     "nr": "A1",
+     "uebung": "goblet-squat",
+     "saetze": 2,
+     "von": 10,
+     "bis": 12,
+     "pause": 75,
+     "gewicht": "10–14 kg",
+     "hinweis": ""
+    },
+    {
+     "nr": "A2",
+     "uebung": "latziehen",
+     "saetze": 2,
+     "von": 10,
+     "bis": 12,
+     "pause": 75,
+     "gewicht": "30–40 kg",
+     "hinweis": ""
+    },
+    {
+     "nr": "B1",
+     "uebung": "kh-bankdruecken",
+     "saetze": 2,
+     "von": 10,
+     "bis": 12,
+     "pause": 75,
+     "gewicht": "10–14 kg je Hand",
+     "hinweis": ""
+    },
+    {
+     "nr": "B2",
+     "uebung": "rumaenisches-kreuzheben",
+     "saetze": 2,
+     "von": 10,
+     "bis": 12,
+     "pause": 75,
+     "gewicht": "10–14 kg je Hand",
+     "hinweis": ""
+    },
+    {
+     "nr": "C1",
+     "uebung": "farmers-walk",
+     "saetze": 2,
+     "von": 40,
+     "bis": 40,
+     "pause": 75,
+     "gewicht": "16 kg je Hand",
+     "hinweis": ""
+    },
+    {
+     "nr": "C2",
+     "uebung": "plank",
+     "saetze": 2,
+     "von": 30,
+     "bis": 45,
+     "pause": 60,
+     "gewicht": null,
+     "hinweis": ""
+    }
+   ]
+  },
+  {
+   "id": "b",
+   "name": "Ganzkörper B",
+   "fokus": "Rücken und Schulter",
+   "tag": "Mittwoch",
+   "minuten": 45,
+   "archiviert": false,
+   "aufwaermen": [
+    "20 Kniebeugen ohne Gewicht",
+    "10 Ausfallschritte mit Rotation",
+    "10 Armkreisen vor und zurück",
+    "Je 1 leichter Satz Beinpresse und Kabelrudern"
+   ],
+   "abkuehlen": [
+    "Waden dehnen, 30 Sek. je Seite",
+    "Hüftbeuger dehnen, 30 Sek. je Seite",
+    "1 Minute Kinderhaltung"
+   ],
+   "uebungen": [
+    {
+     "nr": "A1",
+     "uebung": "beinpresse",
+     "saetze": 2,
+     "von": 12,
+     "bis": 15,
+     "pause": 75,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "A2",
+     "uebung": "kabelrudern",
+     "saetze": 2,
+     "von": 12,
+     "bis": 12,
+     "pause": 75,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "B1",
+     "uebung": "schulterdruecken",
+     "saetze": 2,
+     "von": 10,
+     "bis": 12,
+     "pause": 75,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "B2",
+     "uebung": "ausfallschritt-rueckwaerts",
+     "saetze": 2,
+     "von": 8,
+     "bis": 10,
+     "pause": 75,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "C1",
+     "uebung": "face-pulls",
+     "saetze": 2,
+     "von": 15,
+     "bis": 15,
+     "pause": 60,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "C2",
+     "uebung": "pallof-press",
+     "saetze": 2,
+     "von": 10,
+     "bis": 10,
+     "pause": 60,
+     "gewicht": null,
+     "hinweis": ""
+    }
+   ]
+  },
+  {
+   "id": "c",
+   "name": "Ganzkörper C",
+   "fokus": "Funktionell",
+   "tag": "Freitag",
+   "minuten": 40,
+   "archiviert": false,
+   "aufwaermen": [
+    "10 Hüftbeugen mit Stock",
+    "10 Kniebeugen ohne Gewicht",
+    "10 Armkreisen vor und zurück",
+    "10 leichte Swings"
+   ],
+   "abkuehlen": [
+    "Oberschenkelrückseite dehnen, 30 Sek. je Seite",
+    "Brust dehnen, 30 Sek.",
+    "1 Minute Kinderhaltung"
+   ],
+   "uebungen": [
+    {
+     "nr": "A1",
+     "uebung": "kettlebell-swing",
+     "saetze": 2,
+     "von": 12,
+     "bis": 15,
+     "pause": 75,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "A2",
+     "uebung": "liegestuetz",
+     "saetze": 2,
+     "von": 8,
+     "bis": 15,
+     "pause": 75,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "B1",
+     "uebung": "step-ups",
+     "saetze": 2,
+     "von": 8,
+     "bis": 10,
+     "pause": 75,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "B2",
+     "uebung": "kh-rudern",
+     "saetze": 2,
+     "von": 10,
+     "bis": 12,
+     "pause": 75,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "C1",
+     "uebung": "thruster",
+     "saetze": 2,
+     "von": 10,
+     "bis": 12,
+     "pause": 90,
+     "gewicht": null,
+     "hinweis": ""
+    },
+    {
+     "nr": "C2",
+     "uebung": "dead-bug",
+     "saetze": 2,
+     "von": 8,
+     "bis": 10,
+     "pause": 60,
+     "gewicht": null,
+     "hinweis": ""
+    }
+   ]
+  }
+ ]
+}
