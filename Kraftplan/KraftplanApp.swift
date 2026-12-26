@@ -10,7 +10,7 @@ struct KraftplanApp: App {
 
     var body: some Scene {
         WindowGroup {
-            Hauptansicht()
+            Pruefansicht()
                 .environment(speicher)
                 .environment(gesundheit)
                 .environment(sitzung)
@@ -57,3 +57,54 @@ struct Hauptansicht: View {
         }
     }
 }
+
+struct Pruefansicht: View {
+    @Environment(Speicher.self) private var speicher
+    @Environment(Sitzung.self) private var sitzung
+    @Environment(Gesundheit.self) private var gesundheit
+    private let zeige = UserDefaults.standard.string(forKey: "zeige") ?? ""
+    var body: some View {
+        Group {
+            switch zeige {
+            case "training": NavigationStack { TrainingAnsicht(training: speicher.plan.trainings[0]) }
+            case "uebung": NavigationStack { UebungAnsicht(uebung: speicher.uebung("beinpresse")!) }
+            case "uebungen": UebungenAnsicht()
+            case "verlauf": VerlaufAnsicht()
+            case "eintrag": if let e = speicher.trainings.first { NavigationStack { EintragAnsicht(eintrag: e) } }
+            case "mehr": MehrAnsicht()
+            default: Hauptansicht()
+            }
+        }
+        .task {
+            guard ["lauf", "pause", "frage", "ende", "halten", "speichern"].contains(zeige) else { return }
+            sitzung.verwerfen()
+            try? await Task.sleep(for: .seconds(1))
+            sitzung.starten(speicher.plan.trainings[0])
+            let a = "2026-01-01T10:00:00+01:00;118"
+            print("PULS", Gesundheit.lesen(a + "|" + a.replacingOccurrences(of: "+", with: " ") + "|x;y").count)
+            _ = gesundheit.empfangen(URL(string: "kraftplan://puls?d=" + (Json.jetzt + ";131").addingPercentEncoding(withAllowedCharacters: .alphanumerics)!)!)
+            try? await Task.sleep(for: .seconds(1))
+            func satz() { sitzung.eintragen(Satz(kg: 12, wdh: 12, zeit: Date(), puls: 131)) }
+            if zeige == "halten" { sitzung.springen(5); sitzung.haltStarten() }
+            if ["pause", "frage", "ende", "speichern"].contains(zeige) { satz(); try? await Task.sleep(for: .milliseconds(300)); satz() }
+            if zeige == "frage" { sitzung.pauseBeenden(signal: false); satz() }
+            if ["ende", "speichern"].contains(zeige) {
+                for _ in 0..<40 where !sitzung.abschluss {
+                    if sitzung.daten?.pause != nil { sitzung.pauseBeenden(signal: false) }
+                    if let f = sitzung.frage { sitzung.rueckmeldung(f, .passt, schmerz: f == 2 ? "Schulter links" : "", notiz: "") } else { satz() }
+                    try? await Task.sleep(for: .milliseconds(150))
+                }
+                print("SAETZE", sitzung.daten?.uebungen.map(\.saetze.count) ?? [])
+            }
+            if zeige == "speichern" {
+                try? await Task.sleep(for: .seconds(1))
+                if var e = sitzung.eintrag(anstrengung: 7, notiz: "", punkte: gesundheit.werte(von: Date().addingTimeInterval(-600), bis: Date())) {
+                    e.rueckmeldung = Rueckmeldung(gesamt: "Starkes Training.", uebungen: [.init(uebung: "goblet-squat", text: "Nächstes Mal 14 kg.")])
+                    speicher.sichern(e)
+                }
+                sitzung.verwerfen()
+            }
+        }
+    }
+}
+extension Json { static var jetzt: String { ISO8601DateFormatter().string(from: Date()) } }

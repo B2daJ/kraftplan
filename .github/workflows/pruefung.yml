@@ -1,0 +1,28 @@
+name: Pruefung
+on: {push: {branches: [pruefung]}}
+permissions: {contents: read}
+jobs:
+  sim:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -eo pipefail
+          U=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];l=[x for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone') and 'Pro' in x['name'] and 'Max' not in x['name']];print(l[-1]['udid'])")
+          xcrun simctl boot $U; xcrun simctl bootstatus $U -b >/dev/null
+          xcodebuild -project Kraftplan.xcodeproj -scheme Kraftplan -configuration Debug -destination "id=$U" -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | grep -E "error:|warning:|BUILD"
+          xcrun simctl install $U build/Build/Products/Debug-iphonesimulator/Kraftplan.app
+          mkdir b; B=com.asbemj.kraftplan
+          xcrun simctl launch $U $B; sleep 15
+          for z in start training uebung uebungen lauf halten pause frage ende speichern verlauf eintrag mehr; do
+            xcrun simctl terminate $U $B || true
+            (xcrun simctl launch --console-pty $U $B -zeige $z > b/$z.log 2>&1 &) ; sleep 14
+            xcrun simctl io $U screenshot b/$z.png >/dev/null 2>&1
+            echo "$z läuft: $(xcrun simctl spawn $U launchctl list | grep -c $B)"; head -c 1500 b/$z.log
+          done
+          find ~/Library/Logs/DiagnosticReports -name 'Kraftplan*' -exec head -c 6000 {} \;
+          sips -Z 900 b/*.png >/dev/null
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: bilder, path: b}
