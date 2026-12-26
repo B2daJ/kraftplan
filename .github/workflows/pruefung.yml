@@ -1,6 +1,6 @@
 name: Pruefung
 on: {push: {branches: [pruefung]}}
-permissions: {contents: read}
+permissions: {contents: write}
 jobs:
   sim:
     runs-on: macos-latest
@@ -17,12 +17,14 @@ jobs:
           xcrun simctl launch $U $B; sleep 15
           for z in start training uebung uebungen lauf halten pause frage ende speichern verlauf eintrag mehr; do
             xcrun simctl terminate $U $B || true
-            (xcrun simctl launch --console-pty $U $B -zeige $z > b/$z.log 2>&1 &) ; sleep 14
+            (xcrun simctl launch --console-pty $U $B -zeige $z > b/$z.log 2>&1 &) ; sleep 7
             xcrun simctl io $U screenshot b/$z.png >/dev/null 2>&1
             echo "$z läuft: $(xcrun simctl spawn $U launchctl list | grep -c $B)"; head -c 1500 b/$z.log
           done
           find ~/Library/Logs/DiagnosticReports -name 'Kraftplan*' -exec head -c 6000 {} \;
-          sips -Z 900 b/*.png >/dev/null
+          sips -Z 1000 b/*.png >/dev/null
+          git config user.name Claude; git config user.email noreply@anthropic.com
+          git checkout --orphan pruefbilder; git rm -rqf --cached .; git add -f b; git commit -qm "Prüfbilder"; git push -qf origin pruefbilder
       - if: always()
         uses: actions/upload-artifact@v4
         with: {name: bilder, path: b}
