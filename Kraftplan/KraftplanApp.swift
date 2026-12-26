@@ -84,7 +84,7 @@ struct Pruefansicht: View {
             print("PULS", Gesundheit.lesen(a + "|" + a.replacingOccurrences(of: "+", with: " ") + "|x;y").count)
             _ = gesundheit.empfangen(URL(string: "kraftplan://puls?d=" + (Json.jetzt + ";131").addingPercentEncoding(withAllowedCharacters: .alphanumerics)!)!)
             try? await Task.sleep(for: .seconds(1))
-            func satz() { sitzung.eintragen(Satz(kg: 12, wdh: 12, zeit: Date(), puls: 131)) }
+            @MainActor func satz() { sitzung.eintragen(Satz(kg: 12, wdh: 12, zeit: Date(), puls: 131)) }
             if zeige == "halten" { sitzung.springen(5); sitzung.haltStarten() }
             if ["pause", "frage", "ende", "speichern"].contains(zeige) { satz(); try? await Task.sleep(for: .milliseconds(300)); satz() }
             if zeige == "frage" { sitzung.pauseBeenden(signal: false); satz() }
