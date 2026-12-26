@@ -21,3 +21,7 @@ BariStore vergibt beim Signieren kein Recht für Apple Health. Der Kurzbefehl li
 Danach in der App unter Mehr > Puls „Kurzbefehl testen“ antippen, Health-Zugriff erlauben und den Schalter „eingerichtet“ einschalten.
 
 Während des Trainings muss auf der Apple Watch „Krafttraining“ laufen, sonst misst sie den Puls nur alle paar Minuten.
+
+## Herkunft der Übungsvideos
+
+Die Videos in `Kraftplan/Videos` sind computeranimiert (Blender). Das Personenmodell stammt aus der Microsoft-Rocketbox-Bibliothek, MIT-Lizenz, Copyright (c) 2020 Microsoft: https://github.com/microsoft/Microsoft-Rocketbox

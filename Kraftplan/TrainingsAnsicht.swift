@@ -42,7 +42,7 @@ struct TrainingsAnsicht: View {
     private func held(_ t: PlanTraining) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             if let e = t.uebungen.first, let u = speicher.uebung(e.uebung) {
-                FigurAnsicht(uebung: u).allowsHitTesting(false)
+                UebungsBild(uebung: u).allowsHitTesting(false).clipShape(.rect(cornerRadius: 16))
             }
             Text("Als Nächstes").foregroundStyle(Farbe.leise)
             Text(t.name).font(.titelMittel)

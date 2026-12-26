@@ -163,9 +163,10 @@ struct SatzAnsicht: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                FigurAnsicht(uebung: uebung)
-                    .frame(maxWidth: .infinity, maxHeight: 230)
-                    .background(Farbe.karte, in: .rect(cornerRadius: 24))
+                UebungsBild(uebung: uebung)
+                    .frame(maxWidth: .infinity, maxHeight: 250)
+                    .background(Farbe.karte)
+                    .clipShape(.rect(cornerRadius: 24))
                 (Text(plan.nr + " ").foregroundStyle(Farbe.koralle) + Text(uebung.name)).font(.titelMittel)
                 Text(zielText).foregroundStyle(Farbe.leise)
                 if let l = speicher.letzterEintrag(uebung.id) {

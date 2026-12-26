@@ -117,9 +117,10 @@ struct UebungsZeile: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            FigurAnsicht(uebung: uebung, bewegt: false)
-                .frame(width: 76)
-                .background(Farbe.karte, in: .rect(cornerRadius: 12))
+            UebungsBild(uebung: uebung, bewegt: false)
+                .frame(width: 84, height: 70)
+                .background(Farbe.karte)
+                .clipShape(.rect(cornerRadius: 12))
             VStack(alignment: .leading, spacing: 2) {
                 (Text(nr.map { $0 + " " } ?? "").foregroundStyle(Farbe.koralle) + Text(uebung.name))
                     .font(.headline)
