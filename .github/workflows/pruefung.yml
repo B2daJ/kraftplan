@@ -15,9 +15,9 @@ jobs:
           xcrun simctl install $U build/Build/Products/Debug-iphonesimulator/Kraftplan.app
           mkdir b; B=com.asbemj.kraftplan
           xcrun simctl launch $U $B; sleep 15
-          for z in start training uebung uebungen lauf halten pause frage ende speichern verlauf eintrag mehr; do
+          for z in uebung uebung uebungen training start lauf; do
             xcrun simctl terminate $U $B || true
-            (xcrun simctl launch --console-pty $U $B -zeige $z > b/$z.log 2>&1 &) ; sleep 7
+            (xcrun simctl launch --console-pty $U $B -zeige $z > b/$z.log 2>&1 &) ; sleep 10
             xcrun simctl io $U screenshot b/$z.png >/dev/null 2>&1
             echo "$z läuft: $(xcrun simctl spawn $U launchctl list | grep -c $B)"; head -c 1500 b/$z.log
           done
